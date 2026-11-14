@@ -5,7 +5,7 @@
 
 🏫 Diploma Graduate from Government Polytechnic, Srikakulam
 
-💼 Completed a 42-Day Summer Internship at Tines Technology
+💼 Completed a 42-Day Summer Internship at Kynes Technology
 
 🏭 Completed a 6-Month Industrial Internship at a Steel Plant
 
